@@ -3,7 +3,7 @@
 University Cafeteria Menu & Meal Rating System: a full-stack web application with an HTML/CSS/JavaScript
 frontend, a Java Spring Boot REST API and a MySQL 8 database.
 
-**GitHub repository:** https://github.com/birseymert-dot/web-project
+**GitHub repository:** https://github.com/bilalbey123/web-project
 
 | Member | Student ID | Role |
 |---|---|---|
@@ -20,7 +20,7 @@ frontend, a Java Spring Boot REST API and a MySQL 8 database.
 
 ### 2. Get the code
 ```powershell
-git clone https://github.com/birseymert-dot/web-project.git
+git clone https://github.com/bilalbey123/web-project.git
 cd web-project
 ```
 
